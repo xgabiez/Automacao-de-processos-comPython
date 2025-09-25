@@ -1,4 +1,4 @@
-# Automacao de Processos com Python
+# Automacão de Processos com Python
 
 Projeto desenvolvido durante a Imersão Python da Hashtag. 
 
